@@ -1,0 +1,56 @@
+Options -MultiViews -Indexes
+# Polskie znaki w llms.txt, robots.txt i sitemap.xml
+AddCharset UTF-8 .txt .xml .json
+# /en jest jednocześnie plikiem en.html i folderem en/ – bez tego Apache dopisywałby ukośnik
+DirectorySlash Off
+RewriteEngine On
+
+# --- 301: stare adresy -> nowe (zachowuje pozycje w Google) ---
+RewriteRule ^Aktualno(ś|%C5%9B)ci/?$ /aktualnosci [R=301,L,NE]
+RewriteRule ^Kontakt/?$ /kontakt [R=301,L]
+RewriteRule ^Galeria/?$ /galeria [R=301,L]
+RewriteRule ^Menu/?$ /menu [R=301,L]
+RewriteRule ^Homepage/?$ /en [R=301,L,NC]
+RewriteRule ^News/?$ /en/news [R=301,L,NC]
+RewriteRule ^Contact/?$ /en/contact [R=301,L,NC]
+RewriteRule ^Gallery/?$ /en/gallery [R=301,L,NC]
+RewriteRule ^Menu_Eng/?$ /en/menu [R=301,L,NC]
+RewriteRule ^polish/contact/?$ /kontakt [R=301,L,NC]
+RewriteRule ^english/contact_Eng/?$ /en/contact [R=301,L,NC]
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^index\.html$ / [R=301,L]
+
+# --- Ukośnik na końcu -> bez ukośnika (jeden kanoniczny adres) ---
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# --- Nieistniejące pliki -> prawdziwy 404 (a nie strona główna) ---
+# Bez tego np. /.well-known/ai-catalog.json zwracał HTML i Lighthouse zgłaszał błąd.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^\.well-known/ - [R=404,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule \.(json|txt|xml|js|mjs|css|map|png|jpe?g|gif|webp|avif|svg|ico|mp3|woff2?)$ - [R=404,L]
+
+# --- Podstrony z gotowymi meta tagami: /kontakt -> kontakt.html ---
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+# --- Wszystko inne -> aplikacja React ---
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [QSA,L]
+
+# --- Szybkość (Core Web Vitals): kompresja i cache ---
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml text/plain application/xml
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType audio/mpeg "access plus 1 year"
+</IfModule>

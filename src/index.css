@@ -1,0 +1,137 @@
+/*
+  Tailwind CSS v4 – bez "preflight" (resetu Tailwinda), żeby strona wyglądała
+  dokładnie tak jak wcześniej z SASS-em (domyślne style przeglądarki zostają).
+*/
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Breakpointy jak w starym SASS-ie: "do X px włącznie" (max-width: Xpx).
+   Kolejność ma znaczenie – węższy ekran nadpisuje szerszy. */
+@custom-variant upto-1000 (@media (max-width: 1000px));
+@custom-variant upto-960 (@media (max-width: 960px));
+@custom-variant upto-900 (@media (max-width: 900px));
+@custom-variant upto-850 (@media (max-width: 850px));
+@custom-variant upto-800 (@media (max-width: 800px));
+@custom-variant upto-650 (@media (max-width: 650px));
+@custom-variant upto-600 (@media (max-width: 600px));
+
+/* ===== Kolory, rozmiary czcionek i animacje (dawny Variables.scss) ===== */
+@theme {
+  --color-propa-orange: rgba(194, 135, 79, 0.996); /* $colorOrange */
+  --color-propa-blue: rgb(97, 123, 196);           /* $colorBlue */
+  --color-propa-grey: rgb(149, 148, 148);          /* $colorGrey */
+  --color-propa-dirty-white: rgb(201, 187, 187);   /* $colorDirtyWhite */
+  --color-propa-brown: rgb(203, 40, 40);           /* $colorBrown (czerwony) */
+  --color-propa-panel: #1b1a1bca;                  /* tło kafelków / ramek */
+  --color-propa-maroon: rgb(73, 11, 11);           /* przycisk Play Music */
+  --color-propa-shadow: rgb(15, 13, 13);           /* cienie */
+
+  --text-small: 1rem;      /* $fontSizeSmall */
+  --text-midi: 1.3rem;     /* $fontSizeMidi */
+  --text-big: 2rem;        /* $fontSizeBig */
+  --text-very-big: 4rem;   /* $fontSizeVeryBig */
+
+  --animate-propa: propa 1s ease 0.3s both;         /* napis pod tytułem */
+  --animate-propa-fast: propa 0.5s ease 0.3s both;  /* "nie prowadzimy rezerwacji" */
+  --animate-head: head 0.5s ease both;              /* lekkie powiększenie na hover */
+  --animate-menu: menu 0.3s ease;                   /* rozwijanie pozycji menu */
+  --animate-gallery-fade: galleryFadeIn 0.2s ease;
+  --animate-gallery-image: galleryImageIn 0.25s ease;
+
+  @keyframes propa {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes head {
+    from { scale: 100%; }
+    to { scale: 105%; }
+  }
+  @keyframes menu {
+    from { scale: 0; }
+    to { scale: 1; }
+  }
+  @keyframes galleryFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes galleryImageIn {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+  }
+}
+
+/* Ramka używana w kafelkach, newsach, kontakcie, menu i galerii:
+   góra/lewo czerwona, dół/prawo pomarańczowa, zaokrąglone rogi. */
+@utility propa-border {
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--color-propa-brown) var(--color-propa-orange)
+    var(--color-propa-orange) var(--color-propa-brown);
+  border-radius: 0.5rem;
+}
+
+/* ===== Style globalne (dawne index.scss, App.scss, Header.scss i h1/h2 z MainPL.scss) ===== */
+@layer base {
+  :root {
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 200;
+    color-scheme: light dark;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: black;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: 250;
+  }
+
+  h1 {
+    color: var(--color-propa-orange);
+    font-size: var(--text-very-big);
+    padding: 2%;
+    letter-spacing: 0.3rem;
+    font-weight: 400;
+    text-shadow: 0 0.2rem 0.1rem var(--color-propa-shadow);
+  }
+
+  h2 {
+    font-size: var(--text-big);
+    color: var(--color-propa-dirty-white);
+    letter-spacing: 0.1rem;
+  }
+
+  header {
+    padding-top: 1rem;
+    margin-top: 80px;
+    text-align: center;
+  }
+
+  @media (max-width: 960px) {
+    h1 {
+      font-size: 2.5rem;
+      letter-spacing: 0;
+      text-shadow: none;
+    }
+    h2 {
+      display: inline-block;
+      font-size: var(--text-midi);
+      letter-spacing: 0;
+      padding: 0 1rem;
+    }
+  }
+
+  @media (max-width: 650px) {
+    header {
+      width: 100%;
+    }
+  }
+}

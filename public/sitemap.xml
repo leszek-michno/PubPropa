@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://pubpropaganda.eu/</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/"/>
+  </url>
+  <url>
+    <loc>https://pubpropaganda.eu/aktualnosci</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/aktualnosci"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en/news"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/aktualnosci"/>
+  </url>
+  <url>
+    <loc>https://pubpropaganda.eu/menu</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/menu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en/menu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/menu"/>
+  </url>
+  <url>
+    <loc>https://pubpropaganda.eu/galeria</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/galeria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/galeria"/>
+  </url>
+  <url>
+    <loc>https://pubpropaganda.eu/kontakt</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/kontakt"/>
+  </url>
+  <url>
+    <loc>https://pubpropaganda.eu/en</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/"/>
+  </url>
+  <url>
+    <loc>https://pubpropaganda.eu/en/news</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/aktualnosci"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en/news"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/aktualnosci"/>
+  </url>
+  <url>
+    <loc>https://pubpropaganda.eu/en/menu</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/menu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en/menu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/menu"/>
+  </url>
+  <url>
+    <loc>https://pubpropaganda.eu/en/gallery</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/galeria"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/galeria"/>
+  </url>
+  <url>
+    <loc>https://pubpropaganda.eu/en/contact</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pubpropaganda.eu/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pubpropaganda.eu/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pubpropaganda.eu/kontakt"/>
+  </url>
+</urlset>

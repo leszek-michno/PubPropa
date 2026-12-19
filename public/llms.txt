@@ -1,0 +1,31 @@
+# Pub Propaganda Kraków
+
+> Pub Propaganda is one of the oldest pubs in Kraków, operating since the late 1990s at ul. Miodowa 20/3 in the historic Kazimierz district. Known for alternative music (punk, ska, psychobilly, rockabilly), affordable Czech beer and an interior full of original communist-era memorabilia. The website is available in Polish and English.
+
+Key facts:
+
+- Address: ul. Miodowa 20/3, 31-055 Kraków, Poland (Kazimierz)
+- Opening hours: Monday–Thursday 17:00–02:00, Friday–Saturday 18:00–04:00, Sunday 18:00–02:00
+- No table reservations
+- E-mail: contact@pubpropaganda.eu
+
+## Pages (English)
+
+- [Home](https://pubpropaganda.eu/en): About the pub and its history in Kazimierz
+- [News](https://pubpropaganda.eu/en/news): Events, parties, holidays and pub news
+- [Menu](https://pubpropaganda.eu/en/menu): Draught, bottled, craft, gluten-free and alcohol-free beer, cider, vodka, whisky and other drinks with prices in PLN
+- [Gallery](https://pubpropaganda.eu/en/gallery): Photos of the interior and the bar
+- [Contact](https://pubpropaganda.eu/en/contact): Address, map, opening hours and contact form
+
+## Strony (polski)
+
+- [Strona główna](https://pubpropaganda.eu/): O pubie i historii Kazimierza
+- [Aktualności](https://pubpropaganda.eu/aktualnosci): Wydarzenia, imprezy i nowości
+- [Menu](https://pubpropaganda.eu/menu): Piwa, alkohole i napoje z cenami
+- [Galeria](https://pubpropaganda.eu/galeria): Zdjęcia wnętrza pubu
+- [Kontakt](https://pubpropaganda.eu/kontakt): Adres, mapa, godziny otwarcia i formularz kontaktowy
+
+## Optional
+
+- [Facebook](https://www.facebook.com/propapub): Current announcements and events
+- [Instagram](https://www.instagram.com/pub_propaganda/): Photos from the pub
